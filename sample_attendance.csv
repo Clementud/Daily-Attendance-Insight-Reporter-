@@ -1,0 +1,18 @@
+
+student_id,student_name,date,status,arrival_time
+101,John Smith,2026-11-02,Present,08:00
+102,Mary James,2026-11-02,Late,08:35
+103,David Peter,2026-11-02,Absent,
+104,Sarah John,2026-11-02,Present,07:55
+101,John Smith,2026-11-09,Present,08:05
+102,Mary James,2026-11-09,Absent,
+103,David Peter,2026-11-09,Absent,
+104,Sarah John,2026-11-09,Late,08:40
+101,John Smith,2026-11-16,Late,08:45
+102,Mary James,2026-11-16,Absent,
+103,David Peter,2026-11-16,Present,08:00
+104,Sarah John,2026-11-16,Present,08:10
+101,John Smith,2026-11-23,Absent,
+102,Mary James,2026-11-23,Absent,
+103,David Peter,2026-11-23,Present,08:00
+104,Sarah John,2026-11-23,Present,08:05
